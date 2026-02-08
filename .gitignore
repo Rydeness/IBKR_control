@@ -1,0 +1,8 @@
+.env
+data/news.db
+data/daemon.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
