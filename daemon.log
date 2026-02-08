@@ -1,0 +1,635 @@
+2026-02-08 08:37:23 [INFO] main: Starting daemon mode (interval: 15 min)
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 08:37:23 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:23 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:24 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:24 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 08:37:24 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 08:37:24 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 08:37:24 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:37:24 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:24 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 08:37:24 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 08:37:25 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 08:37:25 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 08:37:25 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 08:37:25 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:25 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 08:37:26 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:37:29 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:37:32 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:37:33 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 08:37:33 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 08:37:33 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 08:37:33 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 08:37:33 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:37:33 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:37:34 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:37:34 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:37:34 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 08:37:35 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:37:35 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 08:37:35 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 08:37:35 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 08:37:35 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:35 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:35 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:36 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 08:37:36 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 08:37:36 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:37:37 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 08:37:37 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 08:37:37 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 08:37:37 [INFO] sources.reddit: Reddit: fetched 20 relevant posts from 5 subs
+2026-02-08 08:37:37 [INFO] main: Total fetched: 152 articles
+2026-02-08 08:37:37 [INFO] analysis.dedup: Dedup: 152 articles in → 0 new
+2026-02-08 08:37:37 [INFO] main: No new articles after dedup
+2026-02-08 08:37:37 [INFO] main: Next scan in 15 minutes
+2026-02-08 08:52:37 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:37 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 08:52:38 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 08:52:38 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:38 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 08:52:39 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 08:52:39 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:39 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 08:52:39 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 08:52:39 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 08:52:41 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:52:44 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:52:47 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 08:52:47 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 08:52:47 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 08:52:47 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 08:52:47 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:52:48 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 08:52:48 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 08:52:48 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 08:52:49 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:49 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:49 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:49 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 08:52:49 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 08:52:49 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 08:52:50 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 08:52:50 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 08:52:50 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 08:52:50 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 08:52:52 [INFO] sources.reddit: Reddit: fetched 20 relevant posts from 5 subs
+2026-02-08 08:52:52 [INFO] main: Total fetched: 152 articles
+2026-02-08 08:52:52 [INFO] analysis.dedup: Dedup: 152 articles in → 3 new
+2026-02-08 08:52:52 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 1-3 of 3
+2026-02-08 08:52:58 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 08:52:58 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8307009244:AAFzfSMHBGHsGVeXhDkZjiD0-sf3KhE6Wcw/sendMessage "HTTP/1.1 200 OK"
+2026-02-08 08:52:58 [INFO] main: Scan complete: {'fetched': 152, 'new': 3, 'analyzed': 3, 'alerts': 0}
+2026-02-08 08:52:58 [INFO] main: Next scan in 15 minutes
+2026-02-08 09:07:58 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:58 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 09:07:59 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:07:59 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 09:08:00 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 09:08:00 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 09:08:00 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 09:08:00 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:08:00 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 09:08:02 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:08:05 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:08:08 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:08:09 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 09:08:09 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:08:09 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 09:08:09 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:08:11 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:08:12 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:08:12 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:08:13 [INFO] sources.reddit: Reddit: fetched 20 relevant posts from 5 subs
+2026-02-08 09:08:13 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 09:08:13 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 09:08:13 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 09:08:13 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:08:13 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 09:08:13 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:08:13 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 09:08:13 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 09:08:13 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:08:14 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 09:08:14 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:08:14 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 09:08:26 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:08:26 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 09:08:26 [INFO] main: Total fetched: 152 articles
+2026-02-08 09:08:27 [INFO] analysis.dedup: Dedup: 152 articles in → 6 new
+2026-02-08 09:08:27 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 1-3 of 6
+2026-02-08 09:08:32 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 09:08:32 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 4-6 of 6
+2026-02-08 09:08:35 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 09:08:35 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8307009244:AAFzfSMHBGHsGVeXhDkZjiD0-sf3KhE6Wcw/sendMessage "HTTP/1.1 200 OK"
+2026-02-08 09:08:35 [INFO] main: Scan complete: {'fetched': 152, 'new': 6, 'analyzed': 6, 'alerts': 0}
+2026-02-08 09:08:35 [INFO] main: Next scan in 15 minutes
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 09:23:35 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:35 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:36 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:36 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:23:36 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 09:23:36 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 09:23:36 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 09:23:37 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 09:23:37 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:37 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 09:23:39 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:23:41 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:23:44 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:23:45 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 09:23:45 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:23:45 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 09:23:45 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:23:47 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:23:48 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 09:23:48 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 09:23:48 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 09:23:49 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:49 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:49 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:49 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 09:23:49 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 09:23:49 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:23:49 [INFO] sources.reddit: Reddit: fetched 20 relevant posts from 5 subs
+2026-02-08 09:23:49 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 09:23:49 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:23:49 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 09:23:49 [INFO] main: Total fetched: 152 articles
+2026-02-08 09:23:50 [INFO] analysis.dedup: Dedup: 152 articles in → 3 new
+2026-02-08 09:23:50 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 1-3 of 3
+2026-02-08 09:23:54 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 09:23:54 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8307009244:AAFzfSMHBGHsGVeXhDkZjiD0-sf3KhE6Wcw/sendMessage "HTTP/1.1 200 OK"
+2026-02-08 09:23:54 [INFO] main: Scan complete: {'fetched': 152, 'new': 3, 'analyzed': 3, 'alerts': 0}
+2026-02-08 09:23:54 [INFO] main: Next scan in 15 minutes
+2026-02-08 09:38:54 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:54 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:38:54 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:54 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:38:54 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:55 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 09:38:55 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:38:56 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 09:38:56 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 09:38:56 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 09:38:56 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:38:56 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 09:38:57 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:38:58 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:38:58 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 09:38:58 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:39:01 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:39:04 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:39:04 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 09:39:04 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:39:04 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 09:39:04 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:39:07 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:39:07 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 09:39:07 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 09:39:07 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 09:39:07 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:39:07 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 09:39:07 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:39:07 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 09:39:07 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 09:39:08 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:39:09 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 09:39:09 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:39:09 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 09:39:09 [INFO] sources.reddit: Reddit: fetched 20 relevant posts from 5 subs
+2026-02-08 09:39:09 [INFO] main: Total fetched: 152 articles
+2026-02-08 09:39:09 [INFO] analysis.dedup: Dedup: 152 articles in → 4 new
+2026-02-08 09:39:09 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 1-3 of 4
+2026-02-08 09:39:13 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 09:39:13 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 4-4 of 4
+2026-02-08 09:39:14 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 09:39:14 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8307009244:AAFzfSMHBGHsGVeXhDkZjiD0-sf3KhE6Wcw/sendMessage "HTTP/1.1 200 OK"
+2026-02-08 09:39:14 [INFO] main: Scan complete: {'fetched': 152, 'new': 4, 'analyzed': 4, 'alerts': 0}
+2026-02-08 09:39:14 [INFO] main: Next scan in 15 minutes
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 09:54:14 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:14 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:15 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:15 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 09:54:15 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 09:54:15 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 09:54:16 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 09:54:16 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 09:54:16 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 09:54:16 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:16 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 09:54:18 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:54:21 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:54:23 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:54:25 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 09:54:25 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:54:25 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 09:54:25 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:54:26 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 09:54:26 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 09:54:26 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 09:54:26 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 09:54:26 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:27 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:27 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:27 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 09:54:27 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 09:54:27 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 09:54:27 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 09:54:27 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 09:54:27 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 09:54:28 [INFO] sources.reddit: Reddit: fetched 19 relevant posts from 5 subs
+2026-02-08 09:54:28 [INFO] main: Total fetched: 151 articles
+2026-02-08 09:54:29 [INFO] analysis.dedup: Dedup: 151 articles in → 3 new
+2026-02-08 09:54:29 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 1-3 of 3
+2026-02-08 09:54:32 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 09:54:32 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8307009244:AAFzfSMHBGHsGVeXhDkZjiD0-sf3KhE6Wcw/sendMessage "HTTP/1.1 200 OK"
+2026-02-08 09:54:32 [INFO] main: Scan complete: {'fetched': 151, 'new': 3, 'analyzed': 3, 'alerts': 0}
+2026-02-08 09:54:32 [INFO] main: Next scan in 15 minutes
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:33 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:09:33 [INFO] sources.sec: SEC: fetched 80 filings, 0 portfolio-relevant
+2026-02-08 10:09:34 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 10:09:34 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 10:09:34 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:09:34 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 10:09:34 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:34 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 10:09:37 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:09:39 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:09:41 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 10:09:41 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:09:41 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 10:09:41 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:09:42 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:09:43 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 10:09:43 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 10:09:43 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 10:09:44 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:44 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:44 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:44 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 10:09:44 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 10:09:44 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:09:44 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 10:09:44 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:09:44 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 10:09:45 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:09:47 [INFO] sources.reddit: Reddit: fetched 19 relevant posts from 5 subs
+2026-02-08 10:09:47 [INFO] main: Total fetched: 151 articles
+2026-02-08 10:09:47 [INFO] analysis.dedup: Dedup: 151 articles in → 0 new
+2026-02-08 10:09:47 [INFO] main: No new articles after dedup
+2026-02-08 10:09:47 [INFO] main: Next scan in 15 minutes
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:47 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 10:24:47 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 10:24:47 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:48 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:48 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:24:48 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 10:24:49 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:49 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 10:24:49 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 10:24:49 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 10:24:51 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:24:54 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:24:56 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 10:24:56 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:24:56 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 10:24:56 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:24:57 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:24:57 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 10:24:57 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 10:24:57 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 10:24:57 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:57 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:57 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:58 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 10:24:58 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 10:24:58 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:24:58 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 10:24:58 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:24:58 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 10:25:00 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:25:02 [INFO] sources.reddit: Reddit: fetched 19 relevant posts from 5 subs
+2026-02-08 10:25:02 [WARNING] sources.sec: SEC 10-K fetch failed: 
+2026-02-08 10:25:03 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:25:03 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:25:03 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:25:03 [INFO] sources.sec: SEC: fetched 60 filings, 0 portfolio-relevant
+2026-02-08 10:25:03 [INFO] main: Total fetched: 151 articles
+2026-02-08 10:25:03 [INFO] analysis.dedup: Dedup: 151 articles in → 0 new
+2026-02-08 10:25:03 [INFO] main: No new articles after dedup
+2026-02-08 10:25:03 [INFO] main: Next scan in 15 minutes
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/trending/symbols.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [WARNING] sources.sentiment: StockTwits trending failed: Client error '403 Forbidden' for url 'https://api.stocktwits.com/api/2/trending/symbols.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/NVDA.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/business/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/MSFT.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/GOOGL.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/AMD.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://newsapi.org/v2/everything?q=%22NVDA%22%20OR%20%22MSFT%22%20OR%20%22GOOGL%22%20OR%20%22AMD%22%20OR%20%22TSM%22%20OR%20%22RIO%22%20OR%20%22BHP%22%20OR%20%22VALE%22%20OR%20%22FCX%22%20OR%20%22ALB%22%20OR%20%22artificial%20intelligence%22%20OR%20%22AI%20chips%22%20OR%20%22GPU%20shortage%22%20OR%20%22LLM%22%20OR%20%22machine%20learning%22%20OR%20%22NVIDIA%20earnings%22%20OR%20%22data%20center%22%20OR%20%22lithium%20supply%22%20OR%20%22rare%20earth%22%20OR%20%22cobalt%22&from=2026-02-07&sortBy=publishedAt&language=en&pageSize=50&apiKey=b231af1cf9274e3da93a3ef4ab252366 "HTTP/1.1 200 OK"
+2026-02-08 10:40:03 [INFO] sources.newsapi: NewsAPI: fetched 50 articles
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/TSM.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/RIO.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-K&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/BHP.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/VALE.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:03 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/FCX.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://api.stocktwits.com/api/2/streams/symbol/ALB.json "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:04 [INFO] sources.sentiment: StockTwits: fetched 0 items
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147 "HTTP/1.1 200 OK"
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://www.ecb.europa.eu/rss/press.html "HTTP/1.1 200 OK"
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069 "HTTP/1.1 200 OK"
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://www.bankofengland.co.uk/rss/news "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:04 [WARNING] sources.policy: Policy feed https://www.bankofengland.co.uk/rss/news failed: Client error '403 Forbidden' for url 'https://www.bankofengland.co.uk/rss/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/wallstreetbets/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:40:04 [INFO] httpx: HTTP Request: GET https://xueqiu.com/service/v5/stock/hot_stock/list.json?size=10&_type=10&type=10 "HTTP/1.1 403 Forbidden"
+2026-02-08 10:40:04 [INFO] sources.sentiment: Xueqiu: fetched 0 items
+2026-02-08 10:40:05 [INFO] httpx: HTTP Request: GET https://oilprice.com/rss/main "HTTP/1.1 200 OK"
+2026-02-08 10:40:05 [INFO] httpx: HTTP Request: GET https://www.federalreserve.gov/feeds/press_all.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:05 [INFO] sources.rss: RSS: fetched 43 relevant articles from 6 feeds
+2026-02-08 10:40:07 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/stocks/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:40:10 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/investing/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:40:13 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/commodities/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:40:13 [INFO] httpx: HTTP Request: GET https://home.treasury.gov/news/press-releases/rss "HTTP/1.1 404 Not Found"
+2026-02-08 10:40:13 [WARNING] sources.policy: Policy feed https://home.treasury.gov/news/press-releases/rss failed: Client error '404 Not Found' for url 'https://home.treasury.gov/news/press-releases/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:40:13 [INFO] httpx: HTTP Request: GET https://www.whitehouse.gov/feed/ "HTTP/1.1 404 Not Found"
+2026-02-08 10:40:13 [WARNING] sources.policy: Policy feed https://www.whitehouse.gov/feed/ failed: Client error '404 Not Found' for url 'https://www.whitehouse.gov/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:40:16 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/economy/hot.json?limit=25 "HTTP/1.1 200 OK"
+2026-02-08 10:40:17 [INFO] httpx: HTTP Request: GET https://www.imf.org/en/News/Rss "HTTP/1.1 307 Temporary Redirect"
+2026-02-08 10:40:17 [WARNING] sources.policy: Policy feed https://www.imf.org/en/News/Rss failed: Redirect response '307 Temporary Redirect' for url 'https://www.imf.org/en/News/Rss'
+Redirect location: '/en/news/rss'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307
+2026-02-08 10:40:17 [WARNING] sources.policy: Policy feed https://feeds.worldbank.org/rss/newsfeed.xml failed: [Errno 8] nodename nor servname provided, or not known
+2026-02-08 10:40:17 [INFO] httpx: HTTP Request: GET https://www.foreignaffairs.com/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:17 [INFO] httpx: HTTP Request: GET https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:17 [INFO] httpx: HTTP Request: GET https://feeds.bbci.co.uk/news/world/rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:17 [INFO] httpx: HTTP Request: GET https://www.scmp.com/rss/91/feed "HTTP/1.1 301 Moved Permanently"
+2026-02-08 10:40:17 [WARNING] sources.policy: Policy feed https://www.scmp.com/rss/91/feed failed: Redirect response '301 Moved Permanently' for url 'https://www.scmp.com/rss/91/feed'
+Redirect location: 'http://www.scmp.com/rss/91/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-02-08 10:40:18 [INFO] httpx: HTTP Request: GET https://www.eia.gov/rss/press_rss.xml "HTTP/1.1 200 OK"
+2026-02-08 10:40:18 [INFO] sources.reddit: Reddit: fetched 20 relevant posts from 5 subs
+2026-02-08 10:40:18 [INFO] httpx: HTTP Request: GET https://www.iea.org/rss/news.xml "HTTP/1.1 404 Not Found"
+2026-02-08 10:40:18 [WARNING] sources.policy: Policy feed https://www.iea.org/rss/news.xml failed: Client error '404 Not Found' for url 'https://www.iea.org/rss/news.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-02-08 10:40:18 [INFO] sources.policy: Policy: fetched 76 articles, 39 relevant
+2026-02-08 10:40:19 [WARNING] sources.sec: SEC 8-K fetch failed: 
+2026-02-08 10:40:19 [INFO] httpx: HTTP Request: GET https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=40&output=atom "HTTP/1.1 200 OK"
+2026-02-08 10:40:19 [INFO] sources.sec: SEC: fetched 60 filings, 0 portfolio-relevant
+2026-02-08 10:40:19 [INFO] main: Total fetched: 152 articles
+2026-02-08 10:40:19 [INFO] analysis.dedup: Dedup: 152 articles in → 1 new
+2026-02-08 10:40:19 [INFO] analysis.claude_analyzer: Ollama: analyzing batch 1-1 of 1
+2026-02-08 10:40:22 [INFO] httpx: HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-08 10:40:23 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8307009244:AAFzfSMHBGHsGVeXhDkZjiD0-sf3KhE6Wcw/sendMessage "HTTP/1.1 200 OK"
+2026-02-08 10:40:23 [INFO] main: Scan complete: {'fetched': 152, 'new': 1, 'analyzed': 1, 'alerts': 0}
+2026-02-08 10:40:23 [INFO] main: Next scan in 15 minutes

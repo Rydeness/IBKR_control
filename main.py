@@ -19,7 +19,7 @@ from sources.sentiment import SentimentSource
 from analysis.dedup import deduplicate
 from analysis.claude_analyzer import analyze_articles
 from alerts.formatter import format_alert, format_scan_summary
-from alerts.telegram import send_message
+from alerts.telegram import send_message, run_bot_polling
 
 logging.basicConfig(
     level=logging.INFO,
@@ -157,7 +157,11 @@ async def main():
                 await scan_cycle()
             except Exception as e:
                 logger.error("Initial scan failed: %s", e, exc_info=True)
-        await daemon_loop(scan_time)
+        # Run daemon loop and bot polling concurrently
+        await asyncio.gather(
+            daemon_loop(scan_time),
+            run_bot_polling(),
+        )
     else:
         await scan_cycle()
 

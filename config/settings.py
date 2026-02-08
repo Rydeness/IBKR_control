@@ -12,7 +12,10 @@ DB_PATH = DATA_DIR / "news.db"
 # API Keys
 NEWSAPI_KEY = os.getenv("NEWSAPI_KEY", "")
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
+TELEGRAM_CHAT_IDS = [
+    cid.strip() for cid in os.getenv("TELEGRAM_CHAT_IDS", os.getenv("TELEGRAM_CHAT_ID", "")).split(",")
+    if cid.strip()
+]
 
 # Groq (free tier: 30 RPM, Llama 3.3 70B)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
